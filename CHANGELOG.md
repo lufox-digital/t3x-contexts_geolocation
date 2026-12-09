@@ -6,6 +6,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-09
+
 ### Added
 - TYPO3 v12 LTS and v13 LTS support
 - PHP 8.2, 8.3, 8.4, and 8.5 support
@@ -33,6 +35,11 @@ All notable changes to this project will be documented in this file.
 - All classes moved to Netresearch\ContextsGeolocation namespace
 - FlexForms configuration updated for TYPO3 12/13
 - TCA configuration modernized for current TYPO3 versions
+- References to reusable workflows, container images, Renovate presets and the GitHub API name the renamed organisation `lufox-digital`.
+- The extension icon is the Lufox head in white on the blue Lufox tile, and its title names the extension and Lufox Digital GmbH. It replaces the Netresearch logo.
+- `Build/Scripts/verify-harness.sh` is re-synced with `verify-harness.sh` from agent-harness-skill v1.11.2. The CaptainHook check reads `composer.json` as JSON and counts a permitted `captainhook/hook-installer` unless `composer.lock` or the installed-package list lacks it, the platform comes from the origin remote's host, and the shipped-checkpoint check finds the runner in GitLab `include: local` files and `.gitea/workflows` but not in comments.
+- `Build/Scripts/verify-harness.sh` is re-synced with the agent-harness skill's current `verify-harness.sh`. Level 3 now also reports a missing `.harness/checkpoints.yml` (a warning) and counts an enabled `captainhook/hook-installer` plugin as git-hook auto-setup.
+- Author and company in `ext_emconf.php`, `composer.json` and the documentation are now Lufox Digital GmbH (formerly Netresearch DTT GmbH), and the repository moved to the GitHub organisation `lufox-digital` (https://github.com/lufox-digital/t3x-contexts_geolocation). Package name, PHP namespace and extension key are unchanged.
 
 ### Removed
 - Support for TYPO3 11 and earlier
