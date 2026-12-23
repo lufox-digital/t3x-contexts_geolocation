@@ -1,13 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # SPDX-FileCopyrightText: Lufox Digital GmbH
 
-# Default owners for everything in the repository
-* @lufox-digital/typo3
-
-# CI/CD workflows
-/.github/ @lufox-digital/typo3
-
-# Core extension code
-/Classes/ @lufox-digital/typo3
-/Configuration/ @lufox-digital/typo3
-/Tests/ @lufox-digital/typo3
+# No path has an owner here, so no person or team is requested automatically.
+# To ask for a review, name a person on the pull request.
