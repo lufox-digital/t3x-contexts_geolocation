@@ -72,13 +72,16 @@ Checks that run on every pull request in this repository:
 
 - `.github/workflows/checks.yml`: Composer Audit (fails on any advisory for
   an installed package that `composer.json` does not list under
-  `config.audit.ignore`) and Opengrep SAST (fails on findings of severity
-  WARNING or higher), both through `typo3-ci-workflows`' `security.yml`;
+  `config.audit.ignore`) and PHP License Audit (fails on an SSPL or BSL
+  licensed Composer dependency), both through `typo3-ci-workflows`'
+  `php-checks.yml`; Opengrep SAST (fails on findings of severity WARNING or
+  higher) through its `security.yml`;
   Dependency Review (fails on newly added dependencies with a vulnerability
-  of severity high or higher); PHP License Audit (`license-check.yml`, fails
-  on an SSPL or BSL licensed Composer dependency); CodeQL; Betterleaks secret
-  scanning; zizmor for the workflow files. The `fuzz` job skips, because the
-  repository has no Fuzz test suite.
+  of severity high or higher); CodeQL; Betterleaks secret
+  scanning; zizmor for the workflow files. The `php-checks` job runs no fuzz
+  tests, because the repository has no Fuzz test suite.
+- `.github/workflows/pr-quality.yml`: reports the size of a non-draft pull
+  request and, depending on the author's role in the repository, approves it.
 - `.github/workflows/ci.yml`: PHP lint, code style (PHP-CS-Fixer), PHPStan
   (`Build/phpstan.neon`), unit tests and functional tests (MySQL 8.4) for
   PHP 8.2 to 8.6 with TYPO3 12.4 and 13.4, and the documentation rendering.
