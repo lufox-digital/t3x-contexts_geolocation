@@ -65,8 +65,7 @@ This extension follows the organisation-wide Lufox policies:
   `republish.yml`), and `PROJECT_APP_ID` and `PROJECT_APP_PRIVATE_KEY`
   (the merge app of `auto-merge-deps.yml`).
 - [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md):
-  the people and teams with administrative or write access to this
-  repository.
+  the accounts with administrative or write access to this repository.
 
 Checks that run on every pull request in this repository:
 
